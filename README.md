@@ -1,1 +1,1 @@
-# Assignment-4
+Only the map project py file is needed, once it is downloaded and opened in python you can run it in your terminal. It will start with a branch as ask for two branches then the event that caused the branch. To run it a second time you will first have to close out of the flowchart the program produced.
